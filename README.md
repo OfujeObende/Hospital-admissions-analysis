@@ -42,3 +42,7 @@ Files and dashboard preview will be added to this repository.
 
 ## Conclusion
 This project demonstrates how healthcare data analysis and visualisation can reveal patterns in hospital utilisation, departmental performance and patient outcomes.
+
+## Dashboard Preview
+
+![Hospital Admissions Dashboard](Hospital%20admissions%20dashboard.png)
