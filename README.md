@@ -45,4 +45,4 @@ This project demonstrates how healthcare data analysis and visualisation can rev
 
 ## Dashboard Preview
 
-![Hospital Admissions Dashboard](Hospital%20admissions%20dashboard.png)
+![Hospital Admissions Dashboard](hospital%20admissions%20dashboard.png)
